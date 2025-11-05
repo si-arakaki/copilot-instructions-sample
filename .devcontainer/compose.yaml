@@ -1,0 +1,7 @@
+services:
+  app:
+    image: mcr.microsoft.com/devcontainers/go:1.25-trixie
+    container_name: copilot-instructions-sample
+    command: sleep infinity
+    volumes:
+      - ..:/home/vscode/github.com/si-arakaki/copilot-instructions-sample

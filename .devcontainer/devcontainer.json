@@ -1,0 +1,13 @@
+{
+  "name": "copilot-instructions-sample",
+  "dockerComposeFile": "compose.yaml",
+  "service": "app",
+  "workspaceFolder": "/home/vscode/github.com/si-arakaki/copilot-instructions-sample",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "golang.go"
+      ]
+    }
+  }
+}
